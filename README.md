@@ -2,6 +2,11 @@
 
 [![Build and Deploy](https://github.com/stephenyeargin/trmnl-nyt-best-sellers/actions/workflows/build.yml/badge.svg)](https://github.com/stephenyeargin/trmnl-nyt-best-sellers/actions/workflows/build.yml) [![TRMNL Recipe Connections](https://trmnl-badges.gohk.xyz/badge/connections?recipe=121924)](https://trmnl.com/recipes/121924)
 
+> [!IMPORTANT]
+> As of December 2026, the New York Times is no longer accepting new account registrations. Existing accounts and API keys will be disabled in January 2027.
+>
+> [More Information](https://www.reuters.com/business/media-telecom/new-york-times-shut-down-apis-protect-content-unauthorized-use-2026-12-04/)
+
 ![promo](assets/promo.png)
 
 ### Screenshots
