@@ -1,6 +1,6 @@
 # New York Times Best Sellers for TRMNL
 
-[![Build and Deploy](https://github.com/stephenyeargin/trmnl-nyt-best-sellers/actions/workflows/build.yml/badge.svg)](https://github.com/stephenyeargin/trmnl-nyt-best-sellers/actions/workflows/build.yml) [![TRMNL Recipe Connections](https://trmnl-badges.gohk.xyz/badge/connections?recipe=121924)](https://trmnl.com/recipes/121924)
+[![Build and Deploy](https://github.com/stephenyeargin/trmnl-nyt-best-sellers/actions/workflows/build.yml/badge.svg)](https://github.com/stephenyeargin/trmnl-nyt-best-sellers/actions/workflows/build.yml) [![TRMNL Recipe Connections](https://badges.trmnl.us/badge/connections?recipe=121924)](https://trmnl.com/recipes/121924)
 
 > [!IMPORTANT]
 > As of December 2026, the New York Times is no longer accepting new account registrations. Existing accounts and API keys will be disabled in January 2027.
